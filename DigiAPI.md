@@ -56,7 +56,24 @@ Activities for the API design as a whole.
 
 
 ## API Design and Implementation
+
+API is for researchers, individual developers and other partners. 
+
+The API provides its data via REST/JSON. (XML TBD?). Provided that page content is given via API, the [ALTO](https://www.loc.gov/standards/alto/) format is used for returning page content and coordinates of the each word in the page image. See [[Definitions]] for examples.
+
+For ease of maintenance and support the API should be part of the existing framework. Probably requiring its own virtual server (TBD?) depending on usage levels and extent of the API.
+
 ## In-flow Metrics
+
+Expected benefits are increase and novel ways of using the digital cultural heritage of the newspapers. 
+In the long-term, it might enable new partnerships and new kind of ways to also improve the original material, e.g. by enabling to integrate any extensive correction schemes to the master content.
+
+As in strategy and objectives, API woul be one (technical) step towards that plan. Secondly important would be to see how API is used for the developing new kind of apps or services.
+
+In the follow-up metrics sense, it would be important to continuously follow the API usage. Also in point that does the API fulfill its purpose, does it require more promoting and whether performance is in suitable levels. 
+
+TBD: What is the expected effectiveness and value of your API Program?
+
 
 ## Developer Program and Relations
 
@@ -73,11 +90,11 @@ Developer archetypes -> TODO [[UserProfiles]]
 Based on the Developer Segmentation 2014, at http://www.visionmobile.com/product/developer-segmentation-2014/ 
 the most potential segments in DigiAPI case are:
 
-**Explorers **
+**Explorers**
 
 Independent developers to gain experience (e.g. in a hackathons, also can include the researcher use).
 
-**Product Extenders **
+**Product Extenders**
 
 Developers, who have existing systems, but who desire to combine data from multiple sources to enrich existing services further.
 
